@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Import Export Automobiles</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080d18;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    background: rgba(12,20,35,0.95);
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #369cff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #369cff;
+}
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 70px 7%;
+    background:
+    linear-gradient(90deg, #080d18 5%, rgba(8,13,24,.75) 55%, rgba(8,13,24,.25)),
+    url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1800')
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.tag {
+    color: #369cff;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    margin: 25px 0;
+    line-height: 1;
+}
+
+h1 span {
+    color: #369cff;
+}
+
+.hero p {
+    color: #c0c8d5;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 17px 30px;
+    background: #238df0;
+    border-radius: 9px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #126ac0;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 80px 7%;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #9daabc;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #121d30;
+    border: 1px solid #25344a;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #369cff;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aab6c8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.price {
+    color: #369cff;
+    font-size: 21px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+footer {
+    padding: 35px;
+    text-align: center;
+    background: #050912;
+    color: #8290a4;
+}
+
+@media(max-width:700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+    .hero {
+        min-height: 550px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">IMPORT EXPORT</div>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#vehicules">Véhicules</a>
+        <a href="#entreprise">Entreprise</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+    <div class="hero-content">
+        <div class="tag">IMPORTATION • EXPORTATION • OCCASION</div>
+
+        <h1>VOTRE PROCHAIN<br><span>VÉHICULE</span></h1>
+
+        <p>
+            Découvrez notre sélection de véhicules d'occasion.
+            Des automobiles sélectionnées avec soin,
+            disponibles à l'import et à l'export.
+        </p>
+
+        <a href="#vehicules" class="btn">
+            Découvrir nos véhicules →
+        </a>
+    </div>
+</section>
+
+<section id="vehicules">
+    <h2 class="section-title">Nos véhicules</h2>
+    <p class="subtitle">
+        Découvrez nos dernières occasions disponibles.
+    </p>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800" alt="BMW">
+            <div class="card-content">
+                <h3>BMW Série 3</h3>
+                <p>Berline • Occasion • Automatique</p>
+                <div class="price">35 000 €</div>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800" alt="Mercedes">
+            <div class="card-content">
+                <h3>Mercedes Classe C</h3>
+                <p>Berline • Occasion • Automatique</p>
+                <div class="price">42 000 €</div>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800" alt="Porsche">
+            <div class="card-content">
+                <h3>Porsche 911</h3>
+                <p>Sportive • Occasion • Automatique</p>
+                <div class="price">95 000 €</div>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<section id="entreprise">
+    <h2 class="section-title">Notre entreprise</h2>
+    <p class="subtitle">
+        Spécialiste de l'import-export automobile,
+        nous proposons un catalogue de véhicules d'occasion
+        pour répondre aux attentes de nos clients.
+    </p>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Nous contacter</h2>
+    <p class="subtitle">
+        Vous recherchez un véhicule particulier ?
+        Contactez notre équipe.
+    </p>
+</section>
+</main>
+
+<footer>
+    © 2026 IMPORT EXPORT AUTOMOBILES — Tous droits réservés.
+</footer>
+
+</body>
+</html>
